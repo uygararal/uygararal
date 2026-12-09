@@ -3,15 +3,15 @@
 **Geomatics Engineering Student — Kocaeli University**  
 *Harita Mühendisliği Öğrencisi — Kocaeli Üniversitesi*
 
-Focused on Geographic Information Systems (GIS), thematic cartography, geodetic computations, and spatial data analysis.  
-*Coğrafi Bilgi Sistemleri (CBS), tematik kartografya, jeodezik hesaplamalar ve mekansal veri analizi alanlarına odaklanmaktadır.*
+Focused on Geographic Information Systems (GIS), thematic cartography, and geodetic computations.  
+*Coğrafi Bilgi Sistemleri (CBS), tematik kartografya ve jeodezik hesaplamalar üzerine çalışmaktadır.*
 
 ---
 
 ### Core Tools / Temel Araçlar
-* **GIS & Cartography / CBS & Kartografya:** QGIS, ArcGIS Pro, Coordinate Reference Systems (CRS)
-* **Programming & Data / Programlama & Veri:** Python, Pandas, GeoPandas, OpenAlex API
-* **Workflow / İş Akışı:** Git, GitHub, LaTeX, Markdown
+* **GIS & Cartography / CBS & Kartografya:** QGIS, Thematic Mapping
+* **Programming & Data / Programlama & Veri:** Python (NumPy, Pandas, Matplotlib), OpenAlex API
+* **Workflow / İş Akışı:** Git, GitHub, Markdown
 
 ---
 
